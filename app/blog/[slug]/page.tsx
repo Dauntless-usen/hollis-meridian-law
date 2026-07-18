@@ -104,7 +104,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       <CtaBand
         title="Have a question about your own situation?"
-        description="Every case is different — talk to us about the specifics."
+        description="Every case is different - talk to us about the specifics."
       />
     </>
   );

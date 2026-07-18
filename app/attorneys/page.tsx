@@ -10,7 +10,7 @@ import { attorneys } from "@/lib/data/attorneys";
 export const metadata: Metadata = {
   title: "Attorneys",
   description:
-    "Meet the attorneys of Hollis & Meridian LLP — business, real estate, family law, and estate planning counsel in Asheville, NC.",
+    "Meet the attorneys of Hollis & Meridian LLP - business, real estate, family law, and estate planning counsel in Asheville, NC.",
 };
 
 export default function AttorneysPage() {

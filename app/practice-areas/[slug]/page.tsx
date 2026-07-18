@@ -141,7 +141,7 @@ export default async function PracticeAreaPage({ params }: PageProps) {
 
       <CtaBand
         title={`Have a question about ${area.title.toLowerCase()}?`}
-        description="Reach out for a consultation — we'll tell you plainly what your options are."
+        description="Reach out for a consultation - we'll tell you plainly what your options are."
       />
     </>
   );

@@ -4,7 +4,7 @@ export const firm = {
   name: "Hollis & Meridian LLP",
   tagline: "Counsel with roots.",
   positioning:
-    "A mid-sized firm built on the idea that good legal work is patient work — three generations of practice in business, property, and family law.",
+    "A mid-sized firm built on the idea that good legal work is patient work - three generations of practice in business, property, and family law.",
   description:
     "Hollis & Meridian LLP is an Asheville, North Carolina law firm practicing business law, real estate law, family law, estate planning, and civil litigation.",
   location: "Asheville, North Carolina",

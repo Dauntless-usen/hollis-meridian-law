@@ -30,7 +30,7 @@ export async function generateMetadata({
     description: attorney.bio,
     alternates: { canonical: `${SITE_URL}/attorneys/${attorney.slug}` },
     openGraph: {
-      title: `${attorney.name} — ${attorney.title}`,
+      title: `${attorney.name} - ${attorney.title}`,
       description: attorney.bio,
       url: `${SITE_URL}/attorneys/${attorney.slug}`,
       type: "profile",

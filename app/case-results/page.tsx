@@ -26,7 +26,7 @@ export default function CaseResultsPage() {
           <SectionHeading
             eyebrow="Track Record"
             title="Case Results"
-            description="A sample of matters we've resolved for clients. Every case is different, and past results don't guarantee a similar outcome — but they show how we work."
+            description="A sample of matters we've resolved for clients. Every case is different, and past results don't guarantee a similar outcome - but they show how we work."
           />
         </Reveal>
         <div className="mt-10 flex flex-col gap-6">

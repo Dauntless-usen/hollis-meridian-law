@@ -64,7 +64,7 @@ export default function BlogIndexPage() {
       </section>
       <CtaBand
         title="Have a question this didn't answer?"
-        description="These posts cover common patterns — your situation may need a more specific read."
+        description="These posts cover common patterns - your situation may need a more specific read."
       />
     </>
   );

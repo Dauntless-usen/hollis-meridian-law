@@ -26,15 +26,15 @@ asks the visitor to call or email directly instead of silently failing.
 
 ## Content
 
-- `content/practice-areas/*.mdx` — the five practice area pages, one shared
+- `content/practice-areas/*.mdx` - the five practice area pages, one shared
   dynamic template at `app/practice-areas/[slug]`.
-- `content/blog/*.mdx` — blog posts, rendered via `app/blog/[slug]`.
-- `lib/data/attorneys.ts` and `lib/data/case-results.ts` — structured data
+- `content/blog/*.mdx` - blog posts, rendered via `app/blog/[slug]`.
+- `lib/data/attorneys.ts` and `lib/data/case-results.ts` - structured data
   for attorney bios and case results (not MDX, since there's no long-form
   prose to author there).
 
 ## Scripts
 
-- `npm run dev` — start the dev server
-- `npm run build` — production build
-- `npm run lint` — ESLint
+- `npm run dev` - start the dev server
+- `npm run build` - production build
+- `npm run lint` - ESLint
